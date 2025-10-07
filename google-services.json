@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "254118896069",
+    "project_id": "minefx-7ee40",
+    "storage_bucket": "minefx-7ee40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254118896069:android:6580a308550b07c875ebac",
+        "android_client_info": {
+          "package_name": "com.minefx.alerts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkyXosJv8yLQNP6MlS6mlL3OGNoDYktkA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
